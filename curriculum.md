@@ -27,6 +27,7 @@ description: Educational resources and course material by Numerius Engineering L
     <a class="tag" href="#computing-programming">Computing and programming</a>
     <a class="tag" href="#fpga-embedded">FPGA and embedded systems</a>
     <a class="tag" href="#radio-signals">Radio and signals</a>
+    <a class="tag" href="#image-processing-ml">Image processing and machine learning</a>
   </div>
 </section>
 
@@ -106,6 +107,26 @@ description: Educational resources and course material by Numerius Engineering L
       <h2><a href="https://jwkunz.github.io/LANline/">The LANline Book</a></h2>
       <p>The guide to LANline, with no engineering background assumed. It covers installing the server and Android app, receiving a first signal, and writing short Python programs against the radio's API, then suggests projects to build. A radio primer explains waves, antennas, modulation, software-defined radio, networking, and the voice, data, and picture signals involved. A demo build lets you start without a radio.</p>
       <p><a href="https://jwkunz.github.io/LANline/">Read the book</a> &middot; <a href="https://github.com/jwkunz/LANline">View LANline on GitHub</a></p>
+    </article>
+  </div>
+</section>
+
+<section class="section-block" id="image-processing-ml">
+  <div class="section-heading">
+    <p class="eyebrow">Image Processing and Machine Learning</p>
+    <h2>How neural networks enlarge and clean up pictures, and what it takes to run them on your own device.</h2>
+  </div>
+  <div class="gallery-grid">
+    <article class="gallery-item">
+      <div class="gallery-meta">
+        <span class="tag">Book</span>
+        <span class="tag">Neural networks</span>
+        <span class="tag">Super-resolution</span>
+        <span class="tag">Exercises</span>
+      </div>
+      <h2><a href="https://jwkunz.github.io/EyeRobot/">The EyeRobot Book</a></h2>
+      <p>The guide to EyeRobot, in two parts that can be read in either order. The theory part, at about the level of an undergraduate computer science course, explains the super-resolution problem, how the Real-ESRGAN networks are built and trained, and what it takes to run them on a phone, ending with exercises and further reading. The practice part covers installing and using the Ubuntu app, Android app, and command-line tool.</p>
+      <p><a href="https://jwkunz.github.io/EyeRobot/">Read the book</a> &middot; <a href="https://github.com/jwkunz/EyeRobot">View EyeRobot on GitHub</a></p>
     </article>
   </div>
 </section>
