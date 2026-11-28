@@ -102,8 +102,8 @@ description: Software projects by Numerius Engineering LLC beyond the browser-ba
         <span class="tag">Image enhancement</span>
       </div>
       <h2><a href="https://github.com/jwkunz/EyeRobot">EyeRobot</a></h2>
-      <p>An app that enhances pictures on your own device with Real-ESRGAN, so nothing is uploaded. It upscales PNG, JPEG, and WebP images by 2, 3, or 4 times using four models, offers cropping, rotation, color, filter, sharpening, and noise reduction adjustments, and lets you zoom and compare results. It runs as a desktop app and command-line tool on Ubuntu and as an Android app. It is a working prototype that handles pictures only, with video planned.</p>
-      <p><a href="https://github.com/jwkunz/EyeRobot">View on GitHub</a> &middot; <a href="https://jwkunz.github.io/EyeRobot/">Read the book</a></p>
+      <p>An app that enhances pictures on your own device with Real-ESRGAN, so nothing is uploaded. It upscales PNG, JPEG, and WebP images by 2, 3, or 4 times using four models, offers cropping, rotation, color, filter, sharpening, and noise reduction adjustments, and lets you zoom and compare results. It runs as a desktop app and command-line tool on Ubuntu and as an Android app. Version 1.0 handles still pictures, with video planned, and its releases include the Android app and the Ubuntu desktop and command-line downloads.</p>
+      <p><a href="https://github.com/jwkunz/EyeRobot">View on GitHub</a> &middot; <a href="https://github.com/jwkunz/EyeRobot/releases/latest">Download APK</a> &middot; <a href="https://jwkunz.github.io/EyeRobot/">Read the book</a></p>
     </article>
   </div>
 </section>
