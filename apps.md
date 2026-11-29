@@ -123,7 +123,7 @@ description: Gateway for browser-based applications and software tools developed
       </div>
       <h2><a href="https://jwkunz.github.io/wave_master/">Wave Master</a></h2>
       <p>A surf-themed calculator that converts between frequency and wavelength for an electromagnetic wave in a physical medium, set by dielectric constant, refractive index, or percent of the speed of light. A dial gives the length and phase angle for a fraction of a wavelength, handy for phased-array spacing. It runs entirely on your device, works offline, and is available in the browser and as an Android app built from the same page.</p>
-      <p><a href="https://github.com/jwkunz/wave_master">View on GitHub</a></p>
+      <p><a href="https://github.com/jwkunz/wave_master">View on GitHub</a> &middot; <a href="https://github.com/jwkunz/wave_master/releases/latest">Android APK</a></p>
     </article>
 
     <article class="gallery-item">
