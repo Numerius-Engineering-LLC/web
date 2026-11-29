@@ -115,6 +115,18 @@ description: Gateway for browser-based applications and software tools developed
     </article>
 
     <article class="gallery-item">
+      <img class="gallery-image" src="{{ '/assets/portfolio/wave-master/wave-master-screenshot.png' | relative_url }}" alt="Wave Master: panels for the medium, frequency and wavelength, and a dial for fractions of a wavelength">
+      <div class="gallery-meta">
+        <span class="tag">Web app</span>
+        <span class="tag">Android app</span>
+        <span class="tag">Calculator</span>
+      </div>
+      <h2><a href="https://jwkunz.github.io/wave_master/">Wave Master</a></h2>
+      <p>A surf-themed calculator that converts between frequency and wavelength for an electromagnetic wave in a physical medium, set by dielectric constant, refractive index, or percent of the speed of light. A dial gives the length and phase angle for a fraction of a wavelength, handy for phased-array spacing. It runs entirely on your device, works offline, and is available in the browser and as an Android app built from the same page.</p>
+      <p><a href="https://github.com/jwkunz/wave_master">View on GitHub</a></p>
+    </article>
+
+    <article class="gallery-item">
       <img class="gallery-image" src="{{ '/assets/portfolio/web-calculators/web-calculators-screenshot.png' | relative_url }}" alt="Web Calculators landing page listing the Discrete Time Fourier Transform Viewer and the Plot and Integration Calculator">
       <div class="gallery-meta">
         <span class="tag">Web app</span>
