@@ -183,6 +183,16 @@ description: Software projects by Numerius Engineering LLC beyond the browser-ba
       <p>An Android app that shows a surprise scripture verse. Filters let you choose which volumes, books, and chapters can appear, and a Read in Context button opens the passage. Verses are kept in a local database, and the app is built with Kotlin, Jetpack Compose, Room, DataStore, and Hilt.</p>
       <p><a href="https://github.com/jwkunz/Scripture-Suprise">View on GitHub</a> &middot; <a href="https://github.com/jwkunz/Scripture-Suprise/releases/latest">Download APK</a></p>
     </article>
+    <article class="gallery-item">
+      <div class="gallery-meta">
+        <span class="tag">Kotlin</span>
+        <span class="tag">Android</span>
+        <span class="tag">Calculator</span>
+      </div>
+      <h2><a href="https://github.com/jwkunz/TipTop">TipTop</a></h2>
+      <p>A single-screen Android tip calculator styled like a stock ticker board, with amber and green LEDs, dot-matrix lettering, and a scrolling tape. Enter a bill, pick a preset or custom tip rate, and optionally round the total up to a whole dollar, with the tip absorbing the difference. It requests no permissions and is built with Kotlin and Jetpack Compose.</p>
+      <p><a href="https://github.com/jwkunz/TipTop">View on GitHub</a> &middot; <a href="https://github.com/jwkunz/TipTop/releases/latest">Download APK</a></p>
+    </article>
   </div>
 </section>
 
